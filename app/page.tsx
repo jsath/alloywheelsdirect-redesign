@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import CopyrightYear from "./copyright-year";
 
 // Animated counter component
 function Counter({ end, suffix = "", duration = 2000 }: { end: number; suffix?: string; duration?: number }) {
@@ -572,7 +573,7 @@ export default function Home() {
               <span className="font-display text-xl text-chrome">ALLOY WHEELS DIRECT</span>
             </div>
             <div className="flex items-center gap-6 text-silver text-sm">
-              <span>© 2003-2025 Alloy Wheels Direct</span>
+              <span>© 2003-<CopyrightYear /> Alloy Wheels Direct</span>
               <a href="#" className="hover:text-gold transition-colors">Privacy</a>
               <a href="#" className="hover:text-gold transition-colors">Terms</a>
             </div>
